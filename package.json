@@ -1,5 +1,5 @@
 {
-  "name": "insighta-cli",
+  "name": "@steelmaxima/insighta-cli",
   "version": "1.0.0",
   "description": "Insighta Labs+ CLI",
   "bin": {
